@@ -1,50 +1,52 @@
+**[🏠 Inicio](Home)**
+
 **Producto**
-- [Visión y problema](producto/vision)
-- [Objetivos y alcance](producto/objetivos-y-alcance)
-- [Criterios de aceptación del MVP](producto/criterios-mvp)
-- [Fuera del MVP](producto/fuera-del-mvp)
-- [Modelo comercial](producto/modelo-comercial)
-- [Visión a futuro](producto/vision-a-futuro)
+- [Visión y problema](Producto-Vision)
+- [Objetivos y alcance](Producto-Objetivos-Y-Alcance)
+- [Criterios de aceptación del MVP](Producto-Criterios-Mvp)
+- [Fuera del MVP](Producto-Fuera-Del-Mvp)
+- [Modelo comercial](Producto-Modelo-Comercial)
+- [Visión a futuro](Producto-Vision-A-Futuro)
 
 **Arquitectura**
-- [Stack tecnológico](arquitectura/stack-tecnologico)
-- [Multi-tenant](arquitectura/multi-tenant)
-- [Infraestructura y costos](arquitectura/infraestructura-y-costos)
-- [Estructura del repositorio](arquitectura/repositorio)
-- [Decisiones (ADR)](arquitectura/decisiones)
+- [Stack tecnológico](Arquitectura-Stack-Tecnologico)
+- [Multi-tenant](Arquitectura-Multi-Tenant)
+- [Infraestructura y costos](Arquitectura-Infraestructura-Y-Costos)
+- [Estructura del repositorio](Arquitectura-Repositorio)
+- [Decisiones (ADR)](Arquitectura-Decisiones)
 
 **Módulos funcionales**
-- [Índice de módulos](modulos/indice)
-- [01 Superadministrador](modulos/01-superadmin)
-- [02 Autenticación y usuarios](modulos/02-autenticacion)
-- [03 Dashboard del negocio](modulos/03-dashboard)
-- [04 Categorías](modulos/04-categorias)
-- [05 Productos](modulos/05-productos)
-- [06 Personalización](modulos/06-personalizacion)
-- [07 Menú público](modulos/07-menu-publico)
-- [08 Carrito](modulos/08-carrito)
-- [09 Pedidos por WhatsApp](modulos/09-pedidos-whatsapp)
-- [10 Gestión de pedidos](modulos/10-gestion-pedidos)
-- [11 Código QR](modulos/11-codigo-qr)
-- [12 Estadísticas](modulos/12-estadisticas)
+- [Índice de módulos](Modulos-Indice)
+- [01 Superadministrador](Modulos-01-Superadmin)
+- [02 Autenticación y usuarios](Modulos-02-Autenticacion)
+- [03 Dashboard del negocio](Modulos-03-Dashboard)
+- [04 Categorías](Modulos-04-Categorias)
+- [05 Productos](Modulos-05-Productos)
+- [06 Personalización](Modulos-06-Personalizacion)
+- [07 Menú público](Modulos-07-Menu-Publico)
+- [08 Carrito](Modulos-08-Carrito)
+- [09 Pedidos por WhatsApp](Modulos-09-Pedidos-Whatsapp)
+- [10 Gestión de pedidos](Modulos-10-Gestion-Pedidos)
+- [11 Código QR](Modulos-11-Codigo-Qr)
+- [12 Estadísticas](Modulos-12-Estadisticas)
 
 **Datos y API**
-- [Modelo de datos](datos/modelo-de-datos)
-- [API REST](api/api-rest)
+- [Modelo de datos](Datos-Modelo-De-Datos)
+- [API REST](Api-Rest)
 
 **Seguridad**
-- [Seguridad](seguridad/seguridad)
+- [Seguridad](Seguridad)
 
 **UI/UX**
-- [Diseño UI/UX](ux/diseno-ui-ux)
+- [Diseño UI/UX](Diseno-UI-UX)
 
 **Calidad**
-- [Requisitos no funcionales](calidad/requisitos-no-funcionales)
-- [Estrategia de testing](calidad/estrategia-de-testing)
+- [Requisitos no funcionales](Calidad-Requisitos-No-Funcionales)
+- [Estrategia de testing](Calidad-Estrategia-De-Testing)
 
 **Desarrollo**
-- [Plan de desarrollo (fases)](desarrollo/plan-de-desarrollo)
-- [Primeros pasos](desarrollo/primeros-pasos)
-- [Principios](desarrollo/principios)
-- [Flujo de trabajo en GitLab](desarrollo/flujo-gitlab)
-- [Pendientes y riesgos](desarrollo/pendientes-y-riesgos)
+- [Plan de desarrollo (fases)](Desarrollo-Plan-De-Desarrollo)
+- [Primeros pasos](Desarrollo-Primeros-Pasos)
+- [Principios](Desarrollo-Principios)
+- [Flujo de trabajo en GitHub](Desarrollo-Flujo-Github)
+- [Pendientes y riesgos](Desarrollo-Pendientes-Y-Riesgos)
