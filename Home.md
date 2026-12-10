@@ -1,4 +1,4 @@
-# MenuGo
+# Kumia
 
 Plataforma SaaS multi-tenant de menús digitales y gestión de pedidos para pequeños negocios gastronómicos de Cochabamba, Bolivia.
 
